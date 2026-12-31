@@ -25,7 +25,7 @@ load_dotenv(".env.local")
 
 # Made-up test data. Later this comes from Spring Boot.
 INFO = {
-    "name": "Rahul Sharma",
+    "name": "Ayush Jha",
     "time": "Monday 4 January at 11 AM"
 }
 
